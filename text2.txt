@@ -2,3 +2,4 @@
 More changes
 Yep
 Added featured items
+Fixed Bug and added stuff
