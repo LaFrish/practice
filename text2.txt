@@ -1,2 +1,5 @@
 # practices
 More changes
+Yep
+Added featured items
+BUG FIXED
